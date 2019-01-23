@@ -10,9 +10,6 @@ C|D
 ![image](https://howtomechatronics.com/wp-content/uploads/2016/07/Color-Sorting-Machine-TCS3200-Color-Sensor.jpg)
   
 color sorting is mostly used in sorting food grains.
-B|N|
-|-|-
-C
 
 
 
